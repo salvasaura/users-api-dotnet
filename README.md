@@ -1,4 +1,5 @@
 # UserApi
+![CI](https://github.com/salvasaura/users-api-dotnet/actions/workflows/compilar.yml/badge.svg)
 
 API REST de gestión de usuarios (CRUD) construida con **.NET 10** y **ASP.NET Core**. Empezó como un ejercicio cronometrado de 30 minutos y la estoy evolucionando paso a paso: primero en memoria, y después con tests, CI y persistencia con Entity Framework Core.
 
