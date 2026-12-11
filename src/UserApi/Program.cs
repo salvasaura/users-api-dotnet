@@ -1,5 +1,5 @@
 using Scalar.AspNetCore;
-using UserApi.Services;
+using UserApi.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -29,3 +29,5 @@ app.MapControllers();
 app.MapHealthChecks("/health");
 
 app.Run();
+
+public partial class Program;

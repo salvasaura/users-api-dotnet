@@ -2,4 +2,5 @@
   <Folder Name="/src/">
     <Project Path="src/UserApi/UserApi.csproj" />
   </Folder>
+  <Project Path="tests/UserApi.Tests/UserApi.Tests.csproj" Id="559c803c-96d8-495d-ae5b-278f6542a6b3" />
 </Solution>

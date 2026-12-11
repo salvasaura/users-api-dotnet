@@ -1,6 +1,6 @@
 ﻿using UserApi.Dto;
 
-namespace UserApi.Services
+namespace UserApi.Repository
 {
     public interface IUserRepository
     {

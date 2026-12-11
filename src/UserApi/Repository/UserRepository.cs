@@ -3,7 +3,7 @@ using UserApi.Dto;
 using UserApi.Mappings;
 using UserApi.Models;
 
-namespace UserApi.Services
+namespace UserApi.Repository
 {
     public class UserRepository : IUserRepository
     {

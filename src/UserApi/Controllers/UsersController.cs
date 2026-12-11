@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using UserApi.Dto;
-using UserApi.Services;
+using UserApi.Repository;
 
 namespace UserApi.Controllers
 {
